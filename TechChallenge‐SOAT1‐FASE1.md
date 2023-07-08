@@ -1,8 +1,4 @@
-# Software Architecture - FASE 1
-
-## Tech Challenge
-
-Projeto referente ao estudo de caso de uma aplicação de Totem de Auto Atendimento de um Restaurante, aplicando os conceitos de DDD, Containers e Arquitetura de Software rerente a Fase 01 do curso de Pós Graduação em Software Architecture.
+Projeto referente ao estudo de caso de uma aplicação de Totem de Auto Atendimento de um Restaurante, aplicando os conceitos de DDD, Containers e Arquitetura de Software referente a Fase 01 do curso de Pós Graduação em Software Architecture.
 
 ## Integrantes Grupo 21
 <table>
