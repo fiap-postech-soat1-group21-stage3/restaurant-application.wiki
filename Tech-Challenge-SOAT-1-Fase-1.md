@@ -1,6 +1,7 @@
+# Introdução
 Projeto referente ao estudo de caso de uma aplicação de Totem de Auto Atendimento de um Restaurante, aplicando os conceitos de DDD, Containers e Arquitetura de Software referente a Fase 01 do curso de Pós Graduação em Software Architecture.
 
-## Integrantes Grupo 21
+# Integrantes Grupo 21
 <table>
   <tr>
     <td style="text-align:center">
