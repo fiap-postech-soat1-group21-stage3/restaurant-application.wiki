@@ -5,6 +5,22 @@ Projeto referente ao estudo de caso de uma aplicação de Totem de Auto Atendime
 <table>
   <tr>
     <td style="text-align:center">
+      <a href="https://www.linkedin.com/in/alyssondrews/">
+        <img src="https://avatars.githubusercontent.com/u/49574261?v=4" alt="Avatar Alysson" width="150" height="150">
+      </a>
+      <br>
+      <h5 style="margin:0px">Alysson Pereira Drews</h5>
+      <p style="margin:0px">RM 349365</p>
+      <a href="https://github.com/AlyssonDrews">
+        <img src="https://github.githubassets.com/images/modules/site/icons/footer/github-mark.svg" alt="Github Alysson"
+          width="20" height="20">
+      </a>
+      <a href="https://www.linkedin.com/in/alyssondrews/">
+        <img src="https://github.githubassets.com/images/modules/site/icons/footer/linkedin.svg" alt="Linkedin Alysson"
+          width="20" height="20">
+      </a>
+    </td>
+    <td style="text-align:center">
       <a href="https://www.linkedin.com/in/anamalikovski/">
         <img src="https://avatars.githubusercontent.com/u/13136758?v=4" alt="Avatar Ana" width="150" height="150">
       </a>
