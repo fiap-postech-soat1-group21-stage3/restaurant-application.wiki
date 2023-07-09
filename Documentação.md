@@ -29,6 +29,8 @@ O pagamento de um [pedido](#pedido-order) é transação monetária em troca dos
 ***
 
 # Diagrama DDD
+Os diagramas foram desenhados utilizando a ferramenta [Ergon](https://egon.io/app/)
+
 ##### 01 Cadastro Cliente
 ![01 cadastro_cliente](https://github.com/b-bianca/soat1-challenge1/assets/83218983/c34b2e89-2220-42fe-97ec-2b33243e354d)
 
