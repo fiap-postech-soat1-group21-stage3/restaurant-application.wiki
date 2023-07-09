@@ -1,4 +1,29 @@
-# Linguagem Ubíqua
+# Introdução
+Projeto refere-se a abstração de um sistema de autoatendimento de fast food, o qual seria acionado por uma interface de seleção na qual os clientes podem optar por se identificarem via CPF, se cadastrarem com nome, e-mail ou não se identificar, podendo realizar o pedido na seguinte sequência, sendo todas elas opcionais: Lanche, Acompanhamento, Bebida e Sobremesa. Em cada etapa é exibido o nome, descrição e preço de cada produto. Uma vez que o pedido é confirmado e pago, ele é enviado para a cozinha para ser preparado. Simultaneamente deve aparecer em um monitor para o cliente acompanhar o progresso do seu pedido com as seguintes etapas: Recebido, Em preparação, Pronto. Quando o pedido estiver pronto, o sistema deverá notificar o cliente que ele está pronto para retirada. Ao ser retirado, o pedido deve ser atualizado para o status finalizado.
+
+# O que este projeto possui e faz
+
+☑ Apenas backend e banco de dados;
+
+☑ Utiliza arquitetura hexagonal com conceito de 'Ports & Adapters';
+
+☑ Container para API e banco de dados;
+
+☑ Realização do pedido com fake checkout;
+
+☑ Cadastro do Cliente;
+
+☑ Identificação do Cliente via CPF;
+
+☑ Criar, editar e remover de produto;
+
+☐ Buscar produtos por categoria;
+
+☑ Listar os pedidos;
+
+# Débitos técnicos
+
+# Dicionário | Linguagem Ubíqua
 Nesta seção são definidos os termos para nivelamento de entendimento entre todos os envolvidos do projeto e demais interessados.
 
 ##### Pedido/ Order
