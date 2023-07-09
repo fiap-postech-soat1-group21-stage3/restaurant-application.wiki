@@ -98,4 +98,15 @@ Os diagramas foram desenhados utilizando a ferramenta [Ergon](https://egon.io/ap
 ***
 
 # DDD - Event Storming
+Para a realização do Event Storming foi utilizada a ferramente Miro e o diagrama está disponibilizado no seguinte link para melhor entendimento e detalhes:
 
+[https://miro.com/app/board/uXjVMK9e5-Y=/](https://miro.com/app/board/uXjVMK9e5-Y=/)
+
+Brain Storming (após limpeza de duplicadas e semelhantes)
+![image](https://github.com/b-bianca/soat1-challenge1/assets/83218983/cb5b747e-097a-4b61-8445-d3031c01e975)
+
+Eventos pivotais para Realização, Pagamento, Preparação e Entrega do Pedido
+![SOAT 1 - Grupo 21](https://github.com/b-bianca/soat1-challenge1/assets/83218983/e2bcc804-f1dd-489b-9b8b-91ea2e2623f9)
+
+Enventos com Contextos
+![SOAT 1 - Grupo 21 (2)](https://github.com/b-bianca/soat1-challenge1/assets/83218983/eebd7c58-1267-4579-a0f9-6738ed66f387)
