@@ -28,25 +28,44 @@ O pagamento de um [pedido](#pedido-order) é transação monetária em troca dos
 
 ***
 
-# Diagrama DDD
+# DDD - Diagrama Storytelling
+
 Os diagramas foram desenhados utilizando a ferramenta [Ergon](https://egon.io/app/)
 
 ##### 01 Cadastro Cliente
+* História: Cadastro de Cliente
+* Atores: Cliente, Sistema Restaurante
+
 ![01 cadastro_cliente](https://github.com/b-bianca/soat1-challenge1/assets/83218983/c34b2e89-2220-42fe-97ec-2b33243e354d)
 
 ##### 02 Realizar Pedido
+* História: Fazer um pedido
+* Atores: Cliente, Sistema Restaurante
+
 ![02 realizar_pedido](https://github.com/b-bianca/soat1-challenge1/assets/83218983/b82c70f4-b808-4d2c-a292-f95cd2977d9d)
 
 ##### 03 Pagamento Pedido
+* História: Fazer um pedido
+* Atores: Cliente, Sistema Restaurante, Sistema Externo de Pagamento
+
 ![03 pagamento](https://github.com/b-bianca/soat1-challenge1/assets/83218983/23b95fde-6226-4ef8-b151-a87fa0fe554f)
 
 ##### 04 Recebimento Pedido
+* História: Recebimento do Pedido
+* Atores: Cliente, Sistema Restaurante, Sistema Externo de Pagamento
+
 ![04 recebimento](https://github.com/b-bianca/soat1-challenge1/assets/83218983/316ee288-bf7e-4b74-b457-adccfc7f9b95)
 
 ##### 05 Preparação Pedido
+* História: Preparação Pedido
+* Atores: Cozinha, Sistema Restaurante
+
 ![05 preparacao_pedido](https://github.com/b-bianca/soat1-challenge1/assets/83218983/3f8f28a8-5125-4512-87ed-8855ac93b951)
 
 ##### 06 Retirada & Finalização Pedido
+* História: Retirada & Finalização Pedido
+* Atores: Cliente, Balcão Restaurante, Sistema Restaurante
+
 ![06 retirada_pedido](https://github.com/b-bianca/soat1-challenge1/assets/83218983/8c58cc14-c9e0-41c5-bdd8-6be8beadaa04)
 
 
