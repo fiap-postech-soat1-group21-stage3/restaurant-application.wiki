@@ -17,11 +17,13 @@ Projeto refere-se a abstração de um sistema de autoatendimento de fast food, o
 
 ☑ Criar, editar e remover de produto;
 
-☐ Buscar produtos por categoria;
+☑ Buscar produtos por categoria;
 
 ☑ Listar os pedidos;
 
 # Débitos técnicos
+☐ Endpoint para atualizar Status do Pedido: Em preparação, Pronto, Finalizado
+☐ Testes Automatizados
 
 # Dicionário | Linguagem Ubíqua
 Nesta seção são definidos os termos para nivelamento de entendimento entre todos os envolvidos do projeto e demais interessados.
