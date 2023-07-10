@@ -23,6 +23,7 @@ Projeto refere-se a abstração de um sistema de autoatendimento de fast food, o
 
 # Débitos técnicos
 ☐ Endpoint para atualizar Status do Pedido: Em preparação, Pronto, Finalizado
+
 ☐ Testes Automatizados
 
 # Dicionário | Linguagem Ubíqua
