@@ -106,7 +106,7 @@ Para a realização do Event Storming foi utilizada a ferramente Miro e o diagra
 [https://miro.com/app/board/uXjVMK9e5-Y=/](https://miro.com/app/board/uXjVMK9e5-Y=/)
 
 Brain Storming (após limpeza de duplicadas e semelhantes)
-![image](https://github.com/b-bianca/soat1-challenge1/assets/83218983/cb5b747e-097a-4b61-8445-d3031c01e975)
+![SOAT 1 - Grupo 21 (3)](https://github.com/b-bianca/soat1-challenge1/assets/83218983/08cb2df3-c7d9-47c7-8af5-1b7b922a21d4)
 
 Eventos pivotais para Realização, Pagamento, Preparação e Entrega do Pedido
 ![SOAT 1 - Grupo 21](https://github.com/b-bianca/soat1-challenge1/assets/83218983/e2bcc804-f1dd-489b-9b8b-91ea2e2623f9)
