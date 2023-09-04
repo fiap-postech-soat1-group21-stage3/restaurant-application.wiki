@@ -26,6 +26,8 @@ Projeto refere-se a abstração de um sistema de autoatendimento de fast food, o
 
 ☐ Testes Automatizados
 
+☐ Ajuste da arquitetura para obedecer as regras de clean architecture
+
 # Dicionário | Linguagem Ubíqua
 Nesta seção são definidos os termos para nivelamento de entendimento entre todos os envolvidos do projeto e demais interessados.
 
